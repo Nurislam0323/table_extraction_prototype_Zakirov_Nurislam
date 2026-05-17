@@ -1,0 +1,2936 @@
+[
+  {
+    "sample_id": "russian_0002",
+    "row_idx": 1488,
+    "language": "russian",
+    "image_file": "images/russian_0002.jpg",
+    "html_file": "ground_truth_html/russian_0002.html",
+    "width": 1368,
+    "height": 557,
+    "table_stats": {
+      "rows": 9,
+      "cols": 8,
+      "cells": 58,
+      "span_cells": 3,
+      "grid_area": 72
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0003",
+    "row_idx": 1489,
+    "language": "russian",
+    "image_file": "images/russian_0003.jpg",
+    "html_file": "ground_truth_html/russian_0003.html",
+    "width": 1373,
+    "height": 1809,
+    "table_stats": {
+      "rows": 41,
+      "cols": 3,
+      "cells": 123,
+      "span_cells": 0,
+      "grid_area": 123
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0004",
+    "row_idx": 1490,
+    "language": "russian",
+    "image_file": "images/russian_0004.jpg",
+    "html_file": "ground_truth_html/russian_0004.html",
+    "width": 1139,
+    "height": 1321,
+    "table_stats": {
+      "rows": 18,
+      "cols": 5,
+      "cells": 66,
+      "span_cells": 6,
+      "grid_area": 90
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0005",
+    "row_idx": 1491,
+    "language": "russian",
+    "image_file": "images/russian_0005.jpg",
+    "html_file": "ground_truth_html/russian_0005.html",
+    "width": 1064,
+    "height": 859,
+    "table_stats": {
+      "rows": 15,
+      "cols": 5,
+      "cells": 75,
+      "span_cells": 0,
+      "grid_area": 75
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0010",
+    "row_idx": 1492,
+    "language": "russian",
+    "image_file": "images/russian_0010.jpg",
+    "html_file": "ground_truth_html/russian_0010.html",
+    "width": 1507,
+    "height": 380,
+    "table_stats": {
+      "rows": 7,
+      "cols": 2,
+      "cells": 14,
+      "span_cells": 0,
+      "grid_area": 14
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0011",
+    "row_idx": 1493,
+    "language": "russian",
+    "image_file": "images/russian_0011.jpg",
+    "html_file": "ground_truth_html/russian_0011.html",
+    "width": 1243,
+    "height": 1193,
+    "table_stats": {
+      "rows": 20,
+      "cols": 5,
+      "cells": 97,
+      "span_cells": 3,
+      "grid_area": 100
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0013",
+    "row_idx": 1494,
+    "language": "russian",
+    "image_file": "images/russian_0013.jpg",
+    "html_file": "ground_truth_html/russian_0013.html",
+    "width": 1317,
+    "height": 346,
+    "table_stats": {
+      "rows": 7,
+      "cols": 7,
+      "cells": 43,
+      "span_cells": 1,
+      "grid_area": 49
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0015",
+    "row_idx": 1495,
+    "language": "russian",
+    "image_file": "images/russian_0015.jpg",
+    "html_file": "ground_truth_html/russian_0015.html",
+    "width": 1076,
+    "height": 583,
+    "table_stats": {
+      "rows": 18,
+      "cols": 4,
+      "cells": 63,
+      "span_cells": 4,
+      "grid_area": 72
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0016",
+    "row_idx": 1496,
+    "language": "russian",
+    "image_file": "images/russian_0016.jpg",
+    "html_file": "ground_truth_html/russian_0016.html",
+    "width": 657,
+    "height": 417,
+    "table_stats": {
+      "rows": 10,
+      "cols": 2,
+      "cells": 18,
+      "span_cells": 2,
+      "grid_area": 20
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0017",
+    "row_idx": 1497,
+    "language": "russian",
+    "image_file": "images/russian_0017.jpg",
+    "html_file": "ground_truth_html/russian_0017.html",
+    "width": 839,
+    "height": 169,
+    "table_stats": {
+      "rows": 5,
+      "cols": 3,
+      "cells": 13,
+      "span_cells": 1,
+      "grid_area": 15
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0019",
+    "row_idx": 1498,
+    "language": "russian",
+    "image_file": "images/russian_0019.jpg",
+    "html_file": "ground_truth_html/russian_0019.html",
+    "width": 1360,
+    "height": 303,
+    "table_stats": {
+      "rows": 4,
+      "cols": 5,
+      "cells": 15,
+      "span_cells": 2,
+      "grid_area": 20
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0020",
+    "row_idx": 1499,
+    "language": "russian",
+    "image_file": "images/russian_0020.jpg",
+    "html_file": "ground_truth_html/russian_0020.html",
+    "width": 647,
+    "height": 459,
+    "table_stats": {
+      "rows": 13,
+      "cols": 2,
+      "cells": 25,
+      "span_cells": 1,
+      "grid_area": 26
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0024",
+    "row_idx": 1500,
+    "language": "russian",
+    "image_file": "images/russian_0024.jpg",
+    "html_file": "ground_truth_html/russian_0024.html",
+    "width": 590,
+    "height": 158,
+    "table_stats": {
+      "rows": 3,
+      "cols": 2,
+      "cells": 6,
+      "span_cells": 0,
+      "grid_area": 6
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0026",
+    "row_idx": 1501,
+    "language": "russian",
+    "image_file": "images/russian_0026.jpg",
+    "html_file": "ground_truth_html/russian_0026.html",
+    "width": 2167,
+    "height": 803,
+    "table_stats": {
+      "rows": 13,
+      "cols": 7,
+      "cells": 91,
+      "span_cells": 0,
+      "grid_area": 91
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0027",
+    "row_idx": 1502,
+    "language": "russian",
+    "image_file": "images/russian_0027.jpg",
+    "html_file": "ground_truth_html/russian_0027.html",
+    "width": 1370,
+    "height": 1251,
+    "table_stats": {
+      "rows": 3,
+      "cols": 3,
+      "cells": 7,
+      "span_cells": 1,
+      "grid_area": 9
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0029",
+    "row_idx": 1503,
+    "language": "russian",
+    "image_file": "images/russian_0029.jpg",
+    "html_file": "ground_truth_html/russian_0029.html",
+    "width": 1005,
+    "height": 589,
+    "table_stats": {
+      "rows": 14,
+      "cols": 6,
+      "cells": 79,
+      "span_cells": 1,
+      "grid_area": 84
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0031",
+    "row_idx": 1504,
+    "language": "russian",
+    "image_file": "images/russian_0031.jpg",
+    "html_file": "ground_truth_html/russian_0031.html",
+    "width": 2027,
+    "height": 1291,
+    "table_stats": {
+      "rows": 2,
+      "cols": 6,
+      "cells": 12,
+      "span_cells": 0,
+      "grid_area": 12
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0032",
+    "row_idx": 1505,
+    "language": "russian",
+    "image_file": "images/russian_0032.jpg",
+    "html_file": "ground_truth_html/russian_0032.html",
+    "width": 1470,
+    "height": 1216,
+    "table_stats": {
+      "rows": 18,
+      "cols": 6,
+      "cells": 78,
+      "span_cells": 6,
+      "grid_area": 108
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0033",
+    "row_idx": 1506,
+    "language": "russian",
+    "image_file": "images/russian_0033.jpg",
+    "html_file": "ground_truth_html/russian_0033.html",
+    "width": 1358,
+    "height": 236,
+    "table_stats": {
+      "rows": 4,
+      "cols": 9,
+      "cells": 36,
+      "span_cells": 0,
+      "grid_area": 36
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0035",
+    "row_idx": 1507,
+    "language": "russian",
+    "image_file": "images/russian_0035.jpg",
+    "html_file": "ground_truth_html/russian_0035.html",
+    "width": 1477,
+    "height": 549,
+    "table_stats": {
+      "rows": 14,
+      "cols": 7,
+      "cells": 80,
+      "span_cells": 3,
+      "grid_area": 98
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0040",
+    "row_idx": 1508,
+    "language": "russian",
+    "image_file": "images/russian_0040.jpg",
+    "html_file": "ground_truth_html/russian_0040.html",
+    "width": 1010,
+    "height": 545,
+    "table_stats": {
+      "rows": 15,
+      "cols": 6,
+      "cells": 80,
+      "span_cells": 2,
+      "grid_area": 90
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0041",
+    "row_idx": 1509,
+    "language": "russian",
+    "image_file": "images/russian_0041.jpg",
+    "html_file": "ground_truth_html/russian_0041.html",
+    "width": 1462,
+    "height": 1423,
+    "table_stats": {
+      "rows": 26,
+      "cols": 3,
+      "cells": 78,
+      "span_cells": 0,
+      "grid_area": 78
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0042",
+    "row_idx": 1510,
+    "language": "russian",
+    "image_file": "images/russian_0042.jpg",
+    "html_file": "ground_truth_html/russian_0042.html",
+    "width": 588,
+    "height": 592,
+    "table_stats": {
+      "rows": 13,
+      "cols": 2,
+      "cells": 25,
+      "span_cells": 1,
+      "grid_area": 26
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0044",
+    "row_idx": 1511,
+    "language": "russian",
+    "image_file": "images/russian_0044.jpg",
+    "html_file": "ground_truth_html/russian_0044.html",
+    "width": 1392,
+    "height": 457,
+    "table_stats": {
+      "rows": 10,
+      "cols": 6,
+      "cells": 55,
+      "span_cells": 1,
+      "grid_area": 60
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0045",
+    "row_idx": 1512,
+    "language": "russian",
+    "image_file": "images/russian_0045.jpg",
+    "html_file": "ground_truth_html/russian_0045.html",
+    "width": 1285,
+    "height": 235,
+    "table_stats": {
+      "rows": 4,
+      "cols": 7,
+      "cells": 22,
+      "span_cells": 1,
+      "grid_area": 28
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0049",
+    "row_idx": 1513,
+    "language": "russian",
+    "image_file": "images/russian_0049.jpg",
+    "html_file": "ground_truth_html/russian_0049.html",
+    "width": 1361,
+    "height": 997,
+    "table_stats": {
+      "rows": 10,
+      "cols": 2,
+      "cells": 20,
+      "span_cells": 0,
+      "grid_area": 20
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0052",
+    "row_idx": 1514,
+    "language": "russian",
+    "image_file": "images/russian_0052.jpg",
+    "html_file": "ground_truth_html/russian_0052.html",
+    "width": 550,
+    "height": 551,
+    "table_stats": {
+      "rows": 12,
+      "cols": 2,
+      "cells": 23,
+      "span_cells": 1,
+      "grid_area": 24
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0053",
+    "row_idx": 1515,
+    "language": "russian",
+    "image_file": "images/russian_0053.jpg",
+    "html_file": "ground_truth_html/russian_0053.html",
+    "width": 925,
+    "height": 163,
+    "table_stats": {
+      "rows": 4,
+      "cols": 7,
+      "cells": 24,
+      "span_cells": 2,
+      "grid_area": 28
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0054",
+    "row_idx": 1516,
+    "language": "russian",
+    "image_file": "images/russian_0054.jpg",
+    "html_file": "ground_truth_html/russian_0054.html",
+    "width": 1376,
+    "height": 239,
+    "table_stats": {
+      "rows": 6,
+      "cols": 2,
+      "cells": 11,
+      "span_cells": 1,
+      "grid_area": 12
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0057",
+    "row_idx": 1517,
+    "language": "russian",
+    "image_file": "images/russian_0057.jpg",
+    "html_file": "ground_truth_html/russian_0057.html",
+    "width": 997,
+    "height": 636,
+    "table_stats": {
+      "rows": 11,
+      "cols": 4,
+      "cells": 44,
+      "span_cells": 0,
+      "grid_area": 44
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0058",
+    "row_idx": 1518,
+    "language": "russian",
+    "image_file": "images/russian_0058.jpg",
+    "html_file": "ground_truth_html/russian_0058.html",
+    "width": 1420,
+    "height": 1169,
+    "table_stats": {
+      "rows": 19,
+      "cols": 6,
+      "cells": 94,
+      "span_cells": 4,
+      "grid_area": 114
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0059",
+    "row_idx": 1519,
+    "language": "russian",
+    "image_file": "images/russian_0059.jpg",
+    "html_file": "ground_truth_html/russian_0059.html",
+    "width": 1432,
+    "height": 425,
+    "table_stats": {
+      "rows": 5,
+      "cols": 5,
+      "cells": 21,
+      "span_cells": 1,
+      "grid_area": 25
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0063",
+    "row_idx": 1520,
+    "language": "russian",
+    "image_file": "images/russian_0063.jpg",
+    "html_file": "ground_truth_html/russian_0063.html",
+    "width": 1038,
+    "height": 521,
+    "table_stats": {
+      "rows": 7,
+      "cols": 6,
+      "cells": 42,
+      "span_cells": 0,
+      "grid_area": 42
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0065",
+    "row_idx": 1521,
+    "language": "russian",
+    "image_file": "images/russian_0065.jpg",
+    "html_file": "ground_truth_html/russian_0065.html",
+    "width": 1266,
+    "height": 1127,
+    "table_stats": {
+      "rows": 20,
+      "cols": 5,
+      "cells": 84,
+      "span_cells": 4,
+      "grid_area": 100
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0067",
+    "row_idx": 1522,
+    "language": "russian",
+    "image_file": "images/russian_0067.jpg",
+    "html_file": "ground_truth_html/russian_0067.html",
+    "width": 1369,
+    "height": 883,
+    "table_stats": {
+      "rows": 17,
+      "cols": 4,
+      "cells": 56,
+      "span_cells": 4,
+      "grid_area": 68
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0070",
+    "row_idx": 1523,
+    "language": "russian",
+    "image_file": "images/russian_0070.jpg",
+    "html_file": "ground_truth_html/russian_0070.html",
+    "width": 1363,
+    "height": 668,
+    "table_stats": {
+      "rows": 19,
+      "cols": 8,
+      "cells": 138,
+      "span_cells": 2,
+      "grid_area": 152
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0071",
+    "row_idx": 1524,
+    "language": "russian",
+    "image_file": "images/russian_0071.jpg",
+    "html_file": "ground_truth_html/russian_0071.html",
+    "width": 926,
+    "height": 202,
+    "table_stats": {
+      "rows": 4,
+      "cols": 5,
+      "cells": 12,
+      "span_cells": 2,
+      "grid_area": 20
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0073",
+    "row_idx": 1525,
+    "language": "russian",
+    "image_file": "images/russian_0073.jpg",
+    "html_file": "ground_truth_html/russian_0073.html",
+    "width": 1364,
+    "height": 291,
+    "table_stats": {
+      "rows": 7,
+      "cols": 2,
+      "cells": 14,
+      "span_cells": 0,
+      "grid_area": 14
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0075",
+    "row_idx": 1526,
+    "language": "russian",
+    "image_file": "images/russian_0075.jpg",
+    "html_file": "ground_truth_html/russian_0075.html",
+    "width": 1368,
+    "height": 616,
+    "table_stats": {
+      "rows": 10,
+      "cols": 3,
+      "cells": 30,
+      "span_cells": 0,
+      "grid_area": 30
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0077",
+    "row_idx": 1527,
+    "language": "russian",
+    "image_file": "images/russian_0077.jpg",
+    "html_file": "ground_truth_html/russian_0077.html",
+    "width": 1063,
+    "height": 859,
+    "table_stats": {
+      "rows": 16,
+      "cols": 5,
+      "cells": 76,
+      "span_cells": 1,
+      "grid_area": 80
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0078",
+    "row_idx": 1528,
+    "language": "russian",
+    "image_file": "images/russian_0078.jpg",
+    "html_file": "ground_truth_html/russian_0078.html",
+    "width": 1295,
+    "height": 614,
+    "table_stats": {
+      "rows": 15,
+      "cols": 6,
+      "cells": 70,
+      "span_cells": 4,
+      "grid_area": 90
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0079",
+    "row_idx": 1529,
+    "language": "russian",
+    "image_file": "images/russian_0079.jpg",
+    "html_file": "ground_truth_html/russian_0079.html",
+    "width": 731,
+    "height": 480,
+    "table_stats": {
+      "rows": 7,
+      "cols": 6,
+      "cells": 38,
+      "span_cells": 1,
+      "grid_area": 42
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0081",
+    "row_idx": 1530,
+    "language": "russian",
+    "image_file": "images/russian_0081.jpg",
+    "html_file": "ground_truth_html/russian_0081.html",
+    "width": 1305,
+    "height": 852,
+    "table_stats": {
+      "rows": 17,
+      "cols": 6,
+      "cells": 98,
+      "span_cells": 3,
+      "grid_area": 102
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0083",
+    "row_idx": 1531,
+    "language": "russian",
+    "image_file": "images/russian_0083.jpg",
+    "html_file": "ground_truth_html/russian_0083.html",
+    "width": 1130,
+    "height": 1532,
+    "table_stats": {
+      "rows": 38,
+      "cols": 2,
+      "cells": 76,
+      "span_cells": 0,
+      "grid_area": 76
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0084",
+    "row_idx": 1532,
+    "language": "russian",
+    "image_file": "images/russian_0084.jpg",
+    "html_file": "ground_truth_html/russian_0084.html",
+    "width": 1365,
+    "height": 469,
+    "table_stats": {
+      "rows": 10,
+      "cols": 5,
+      "cells": 43,
+      "span_cells": 4,
+      "grid_area": 50
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0085",
+    "row_idx": 1533,
+    "language": "russian",
+    "image_file": "images/russian_0085.jpg",
+    "html_file": "ground_truth_html/russian_0085.html",
+    "width": 1324,
+    "height": 1368,
+    "table_stats": {
+      "rows": 24,
+      "cols": 2,
+      "cells": 42,
+      "span_cells": 6,
+      "grid_area": 48
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0086",
+    "row_idx": 1534,
+    "language": "russian",
+    "image_file": "images/russian_0086.jpg",
+    "html_file": "ground_truth_html/russian_0086.html",
+    "width": 1009,
+    "height": 391,
+    "table_stats": {
+      "rows": 10,
+      "cols": 6,
+      "cells": 55,
+      "span_cells": 1,
+      "grid_area": 60
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0087",
+    "row_idx": 1535,
+    "language": "russian",
+    "image_file": "images/russian_0087.jpg",
+    "html_file": "ground_truth_html/russian_0087.html",
+    "width": 1223,
+    "height": 478,
+    "table_stats": {
+      "rows": 13,
+      "cols": 4,
+      "cells": 49,
+      "span_cells": 1,
+      "grid_area": 52
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0088",
+    "row_idx": 1536,
+    "language": "russian",
+    "image_file": "images/russian_0088.jpg",
+    "html_file": "ground_truth_html/russian_0088.html",
+    "width": 1443,
+    "height": 1195,
+    "table_stats": {
+      "rows": 7,
+      "cols": 4,
+      "cells": 25,
+      "span_cells": 2,
+      "grid_area": 28
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0089",
+    "row_idx": 1537,
+    "language": "russian",
+    "image_file": "images/russian_0089.jpg",
+    "html_file": "ground_truth_html/russian_0089.html",
+    "width": 1171,
+    "height": 974,
+    "table_stats": {
+      "rows": 18,
+      "cols": 6,
+      "cells": 103,
+      "span_cells": 1,
+      "grid_area": 108
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0090",
+    "row_idx": 1538,
+    "language": "russian",
+    "image_file": "images/russian_0090.jpg",
+    "html_file": "ground_truth_html/russian_0090.html",
+    "width": 1358,
+    "height": 420,
+    "table_stats": {
+      "rows": 6,
+      "cols": 7,
+      "cells": 42,
+      "span_cells": 0,
+      "grid_area": 42
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0092",
+    "row_idx": 1539,
+    "language": "russian",
+    "image_file": "images/russian_0092.jpg",
+    "html_file": "ground_truth_html/russian_0092.html",
+    "width": 1266,
+    "height": 707,
+    "table_stats": {
+      "rows": 8,
+      "cols": 4,
+      "cells": 29,
+      "span_cells": 1,
+      "grid_area": 32
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0093",
+    "row_idx": 1540,
+    "language": "russian",
+    "image_file": "images/russian_0093.jpg",
+    "html_file": "ground_truth_html/russian_0093.html",
+    "width": 1277,
+    "height": 179,
+    "table_stats": {
+      "rows": 2,
+      "cols": 4,
+      "cells": 8,
+      "span_cells": 0,
+      "grid_area": 8
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0094",
+    "row_idx": 1541,
+    "language": "russian",
+    "image_file": "images/russian_0094.jpg",
+    "html_file": "ground_truth_html/russian_0094.html",
+    "width": 887,
+    "height": 1024,
+    "table_stats": {
+      "rows": 25,
+      "cols": 4,
+      "cells": 88,
+      "span_cells": 4,
+      "grid_area": 100
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0096",
+    "row_idx": 1542,
+    "language": "russian",
+    "image_file": "images/russian_0096.jpg",
+    "html_file": "ground_truth_html/russian_0096.html",
+    "width": 1394,
+    "height": 888,
+    "table_stats": {
+      "rows": 23,
+      "cols": 7,
+      "cells": 149,
+      "span_cells": 2,
+      "grid_area": 161
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0097",
+    "row_idx": 1543,
+    "language": "russian",
+    "image_file": "images/russian_0097.jpg",
+    "html_file": "ground_truth_html/russian_0097.html",
+    "width": 2027,
+    "height": 419,
+    "table_stats": {
+      "rows": 4,
+      "cols": 8,
+      "cells": 18,
+      "span_cells": 6,
+      "grid_area": 32
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0099",
+    "row_idx": 1544,
+    "language": "russian",
+    "image_file": "images/russian_0099.jpg",
+    "html_file": "ground_truth_html/russian_0099.html",
+    "width": 1276,
+    "height": 2044,
+    "table_stats": {
+      "rows": 8,
+      "cols": 6,
+      "cells": 43,
+      "span_cells": 1,
+      "grid_area": 48
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0101",
+    "row_idx": 1545,
+    "language": "russian",
+    "image_file": "images/russian_0101.jpg",
+    "html_file": "ground_truth_html/russian_0101.html",
+    "width": 1011,
+    "height": 938,
+    "table_stats": {
+      "rows": 23,
+      "cols": 6,
+      "cells": 108,
+      "span_cells": 6,
+      "grid_area": 138
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0103",
+    "row_idx": 1546,
+    "language": "russian",
+    "image_file": "images/russian_0103.jpg",
+    "html_file": "ground_truth_html/russian_0103.html",
+    "width": 1365,
+    "height": 1344,
+    "table_stats": {
+      "rows": 33,
+      "cols": 2,
+      "cells": 66,
+      "span_cells": 0,
+      "grid_area": 66
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0107",
+    "row_idx": 1547,
+    "language": "russian",
+    "image_file": "images/russian_0107.jpg",
+    "html_file": "ground_truth_html/russian_0107.html",
+    "width": 451,
+    "height": 175,
+    "table_stats": {
+      "rows": 4,
+      "cols": 3,
+      "cells": 12,
+      "span_cells": 0,
+      "grid_area": 12
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0108",
+    "row_idx": 1548,
+    "language": "russian",
+    "image_file": "images/russian_0108.jpg",
+    "html_file": "ground_truth_html/russian_0108.html",
+    "width": 1121,
+    "height": 348,
+    "table_stats": {
+      "rows": 5,
+      "cols": 6,
+      "cells": 25,
+      "span_cells": 1,
+      "grid_area": 30
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0109",
+    "row_idx": 1549,
+    "language": "russian",
+    "image_file": "images/russian_0109.jpg",
+    "html_file": "ground_truth_html/russian_0109.html",
+    "width": 1350,
+    "height": 627,
+    "table_stats": {
+      "rows": 8,
+      "cols": 7,
+      "cells": 56,
+      "span_cells": 0,
+      "grid_area": 56
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0112",
+    "row_idx": 1550,
+    "language": "russian",
+    "image_file": "images/russian_0112.jpg",
+    "html_file": "ground_truth_html/russian_0112.html",
+    "width": 514,
+    "height": 318,
+    "table_stats": {
+      "rows": 6,
+      "cols": 2,
+      "cells": 12,
+      "span_cells": 0,
+      "grid_area": 12
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0113",
+    "row_idx": 1551,
+    "language": "russian",
+    "image_file": "images/russian_0113.jpg",
+    "html_file": "ground_truth_html/russian_0113.html",
+    "width": 1435,
+    "height": 756,
+    "table_stats": {
+      "rows": 16,
+      "cols": 9,
+      "cells": 120,
+      "span_cells": 3,
+      "grid_area": 144
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0114",
+    "row_idx": 1552,
+    "language": "russian",
+    "image_file": "images/russian_0114.jpg",
+    "html_file": "ground_truth_html/russian_0114.html",
+    "width": 1532,
+    "height": 371,
+    "table_stats": {
+      "rows": 7,
+      "cols": 6,
+      "cells": 37,
+      "span_cells": 1,
+      "grid_area": 42
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0115",
+    "row_idx": 1553,
+    "language": "russian",
+    "image_file": "images/russian_0115.jpg",
+    "html_file": "ground_truth_html/russian_0115.html",
+    "width": 1372,
+    "height": 1024,
+    "table_stats": {
+      "rows": 14,
+      "cols": 7,
+      "cells": 88,
+      "span_cells": 3,
+      "grid_area": 98
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0117",
+    "row_idx": 1554,
+    "language": "russian",
+    "image_file": "images/russian_0117.jpg",
+    "html_file": "ground_truth_html/russian_0117.html",
+    "width": 1362,
+    "height": 410,
+    "table_stats": {
+      "rows": 7,
+      "cols": 3,
+      "cells": 19,
+      "span_cells": 1,
+      "grid_area": 21
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0119",
+    "row_idx": 1555,
+    "language": "russian",
+    "image_file": "images/russian_0119.jpg",
+    "html_file": "ground_truth_html/russian_0119.html",
+    "width": 1360,
+    "height": 570,
+    "table_stats": {
+      "rows": 7,
+      "cols": 7,
+      "cells": 43,
+      "span_cells": 1,
+      "grid_area": 49
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0120",
+    "row_idx": 1556,
+    "language": "russian",
+    "image_file": "images/russian_0120.jpg",
+    "html_file": "ground_truth_html/russian_0120.html",
+    "width": 1372,
+    "height": 342,
+    "table_stats": {
+      "rows": 6,
+      "cols": 3,
+      "cells": 16,
+      "span_cells": 1,
+      "grid_area": 18
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0121",
+    "row_idx": 1557,
+    "language": "russian",
+    "image_file": "images/russian_0121.jpg",
+    "html_file": "ground_truth_html/russian_0121.html",
+    "width": 1383,
+    "height": 908,
+    "table_stats": {
+      "rows": 16,
+      "cols": 7,
+      "cells": 112,
+      "span_cells": 0,
+      "grid_area": 112
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0123",
+    "row_idx": 1558,
+    "language": "russian",
+    "image_file": "images/russian_0123.jpg",
+    "html_file": "ground_truth_html/russian_0123.html",
+    "width": 1311,
+    "height": 1181,
+    "table_stats": {
+      "rows": 18,
+      "cols": 5,
+      "cells": 78,
+      "span_cells": 3,
+      "grid_area": 90
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0124",
+    "row_idx": 1559,
+    "language": "russian",
+    "image_file": "images/russian_0124.jpg",
+    "html_file": "ground_truth_html/russian_0124.html",
+    "width": 1064,
+    "height": 841,
+    "table_stats": {
+      "rows": 15,
+      "cols": 5,
+      "cells": 75,
+      "span_cells": 0,
+      "grid_area": 75
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0125",
+    "row_idx": 1560,
+    "language": "russian",
+    "image_file": "images/russian_0125.jpg",
+    "html_file": "ground_truth_html/russian_0125.html",
+    "width": 940,
+    "height": 1180,
+    "table_stats": {
+      "rows": 22,
+      "cols": 5,
+      "cells": 102,
+      "span_cells": 2,
+      "grid_area": 110
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0126",
+    "row_idx": 1561,
+    "language": "russian",
+    "image_file": "images/russian_0126.jpg",
+    "html_file": "ground_truth_html/russian_0126.html",
+    "width": 1376,
+    "height": 577,
+    "table_stats": {
+      "rows": 15,
+      "cols": 2,
+      "cells": 29,
+      "span_cells": 1,
+      "grid_area": 30
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0133",
+    "row_idx": 1562,
+    "language": "russian",
+    "image_file": "images/russian_0133.jpg",
+    "html_file": "ground_truth_html/russian_0133.html",
+    "width": 1440,
+    "height": 685,
+    "table_stats": {
+      "rows": 10,
+      "cols": 4,
+      "cells": 37,
+      "span_cells": 1,
+      "grid_area": 40
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0134",
+    "row_idx": 1563,
+    "language": "russian",
+    "image_file": "images/russian_0134.jpg",
+    "html_file": "ground_truth_html/russian_0134.html",
+    "width": 1529,
+    "height": 332,
+    "table_stats": {
+      "rows": 5,
+      "cols": 2,
+      "cells": 9,
+      "span_cells": 1,
+      "grid_area": 10
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0135",
+    "row_idx": 1564,
+    "language": "russian",
+    "image_file": "images/russian_0135.jpg",
+    "html_file": "ground_truth_html/russian_0135.html",
+    "width": 510,
+    "height": 326,
+    "table_stats": {
+      "rows": 6,
+      "cols": 2,
+      "cells": 12,
+      "span_cells": 0,
+      "grid_area": 12
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0137",
+    "row_idx": 1565,
+    "language": "russian",
+    "image_file": "images/russian_0137.jpg",
+    "html_file": "ground_truth_html/russian_0137.html",
+    "width": 1304,
+    "height": 588,
+    "table_stats": {
+      "rows": 8,
+      "cols": 7,
+      "cells": 56,
+      "span_cells": 0,
+      "grid_area": 56
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0138",
+    "row_idx": 1566,
+    "language": "russian",
+    "image_file": "images/russian_0138.jpg",
+    "html_file": "ground_truth_html/russian_0138.html",
+    "width": 1403,
+    "height": 1034,
+    "table_stats": {
+      "rows": 21,
+      "cols": 4,
+      "cells": 81,
+      "span_cells": 1,
+      "grid_area": 84
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0139",
+    "row_idx": 1567,
+    "language": "russian",
+    "image_file": "images/russian_0139.jpg",
+    "html_file": "ground_truth_html/russian_0139.html",
+    "width": 1364,
+    "height": 380,
+    "table_stats": {
+      "rows": 6,
+      "cols": 4,
+      "cells": 21,
+      "span_cells": 1,
+      "grid_area": 24
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0141",
+    "row_idx": 1568,
+    "language": "russian",
+    "image_file": "images/russian_0141.jpg",
+    "html_file": "ground_truth_html/russian_0141.html",
+    "width": 1361,
+    "height": 275,
+    "table_stats": {
+      "rows": 5,
+      "cols": 8,
+      "cells": 40,
+      "span_cells": 0,
+      "grid_area": 40
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0144",
+    "row_idx": 1569,
+    "language": "russian",
+    "image_file": "images/russian_0144.jpg",
+    "html_file": "ground_truth_html/russian_0144.html",
+    "width": 1536,
+    "height": 268,
+    "table_stats": {
+      "rows": 1,
+      "cols": 8,
+      "cells": 8,
+      "span_cells": 0,
+      "grid_area": 8
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0145",
+    "row_idx": 1570,
+    "language": "russian",
+    "image_file": "images/russian_0145.jpg",
+    "html_file": "ground_truth_html/russian_0145.html",
+    "width": 1448,
+    "height": 1602,
+    "table_stats": {
+      "rows": 29,
+      "cols": 10,
+      "cells": 256,
+      "span_cells": 7,
+      "grid_area": 290
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0146",
+    "row_idx": 1571,
+    "language": "russian",
+    "image_file": "images/russian_0146.jpg",
+    "html_file": "ground_truth_html/russian_0146.html",
+    "width": 1364,
+    "height": 299,
+    "table_stats": {
+      "rows": 5,
+      "cols": 5,
+      "cells": 25,
+      "span_cells": 0,
+      "grid_area": 25
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0147",
+    "row_idx": 1572,
+    "language": "russian",
+    "image_file": "images/russian_0147.jpg",
+    "html_file": "ground_truth_html/russian_0147.html",
+    "width": 1371,
+    "height": 792,
+    "table_stats": {
+      "rows": 17,
+      "cols": 4,
+      "cells": 62,
+      "span_cells": 4,
+      "grid_area": 68
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0149",
+    "row_idx": 1573,
+    "language": "russian",
+    "image_file": "images/russian_0149.jpg",
+    "html_file": "ground_truth_html/russian_0149.html",
+    "width": 1052,
+    "height": 229,
+    "table_stats": {
+      "rows": 4,
+      "cols": 7,
+      "cells": 24,
+      "span_cells": 2,
+      "grid_area": 28
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0152",
+    "row_idx": 1574,
+    "language": "russian",
+    "image_file": "images/russian_0152.jpg",
+    "html_file": "ground_truth_html/russian_0152.html",
+    "width": 1413,
+    "height": 1379,
+    "table_stats": {
+      "rows": 33,
+      "cols": 2,
+      "cells": 66,
+      "span_cells": 0,
+      "grid_area": 66
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0153",
+    "row_idx": 1575,
+    "language": "russian",
+    "image_file": "images/russian_0153.jpg",
+    "html_file": "ground_truth_html/russian_0153.html",
+    "width": 1218,
+    "height": 572,
+    "table_stats": {
+      "rows": 7,
+      "cols": 7,
+      "cells": 49,
+      "span_cells": 0,
+      "grid_area": 49
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0154",
+    "row_idx": 1576,
+    "language": "russian",
+    "image_file": "images/russian_0154.jpg",
+    "html_file": "ground_truth_html/russian_0154.html",
+    "width": 1459,
+    "height": 373,
+    "table_stats": {
+      "rows": 2,
+      "cols": 13,
+      "cells": 26,
+      "span_cells": 0,
+      "grid_area": 26
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0156",
+    "row_idx": 1577,
+    "language": "russian",
+    "image_file": "images/russian_0156.jpg",
+    "html_file": "ground_truth_html/russian_0156.html",
+    "width": 1364,
+    "height": 1666,
+    "table_stats": {
+      "rows": 6,
+      "cols": 3,
+      "cells": 18,
+      "span_cells": 0,
+      "grid_area": 18
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0157",
+    "row_idx": 1578,
+    "language": "russian",
+    "image_file": "images/russian_0157.jpg",
+    "html_file": "ground_truth_html/russian_0157.html",
+    "width": 1333,
+    "height": 1274,
+    "table_stats": {
+      "rows": 25,
+      "cols": 4,
+      "cells": 67,
+      "span_cells": 17,
+      "grid_area": 100
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0158",
+    "row_idx": 1579,
+    "language": "russian",
+    "image_file": "images/russian_0158.jpg",
+    "html_file": "ground_truth_html/russian_0158.html",
+    "width": 932,
+    "height": 1102,
+    "table_stats": {
+      "rows": 22,
+      "cols": 5,
+      "cells": 102,
+      "span_cells": 2,
+      "grid_area": 110
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0159",
+    "row_idx": 1580,
+    "language": "russian",
+    "image_file": "images/russian_0159.jpg",
+    "html_file": "ground_truth_html/russian_0159.html",
+    "width": 916,
+    "height": 424,
+    "table_stats": {
+      "rows": 8,
+      "cols": 4,
+      "cells": 21,
+      "span_cells": 5,
+      "grid_area": 32
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0160",
+    "row_idx": 1581,
+    "language": "russian",
+    "image_file": "images/russian_0160.jpg",
+    "html_file": "ground_truth_html/russian_0160.html",
+    "width": 1400,
+    "height": 906,
+    "table_stats": {
+      "rows": 9,
+      "cols": 2,
+      "cells": 18,
+      "span_cells": 0,
+      "grid_area": 18
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0162",
+    "row_idx": 1582,
+    "language": "russian",
+    "image_file": "images/russian_0162.jpg",
+    "html_file": "ground_truth_html/russian_0162.html",
+    "width": 1358,
+    "height": 646,
+    "table_stats": {
+      "rows": 12,
+      "cols": 6,
+      "cells": 57,
+      "span_cells": 3,
+      "grid_area": 72
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0164",
+    "row_idx": 1583,
+    "language": "russian",
+    "image_file": "images/russian_0164.jpg",
+    "html_file": "ground_truth_html/russian_0164.html",
+    "width": 542,
+    "height": 202,
+    "table_stats": {
+      "rows": 1,
+      "cols": 2,
+      "cells": 2,
+      "span_cells": 0,
+      "grid_area": 2
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0165",
+    "row_idx": 1584,
+    "language": "russian",
+    "image_file": "images/russian_0165.jpg",
+    "html_file": "ground_truth_html/russian_0165.html",
+    "width": 1260,
+    "height": 180,
+    "table_stats": {
+      "rows": 2,
+      "cols": 4,
+      "cells": 8,
+      "span_cells": 0,
+      "grid_area": 8
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0168",
+    "row_idx": 1585,
+    "language": "russian",
+    "image_file": "images/russian_0168.jpg",
+    "html_file": "ground_truth_html/russian_0168.html",
+    "width": 1502,
+    "height": 712,
+    "table_stats": {
+      "rows": 3,
+      "cols": 2,
+      "cells": 6,
+      "span_cells": 0,
+      "grid_area": 6
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0170",
+    "row_idx": 1586,
+    "language": "russian",
+    "image_file": "images/russian_0170.jpg",
+    "html_file": "ground_truth_html/russian_0170.html",
+    "width": 2166,
+    "height": 667,
+    "table_stats": {
+      "rows": 11,
+      "cols": 6,
+      "cells": 66,
+      "span_cells": 0,
+      "grid_area": 66
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0173",
+    "row_idx": 1587,
+    "language": "russian",
+    "image_file": "images/russian_0173.jpg",
+    "html_file": "ground_truth_html/russian_0173.html",
+    "width": 928,
+    "height": 1068,
+    "table_stats": {
+      "rows": 22,
+      "cols": 5,
+      "cells": 102,
+      "span_cells": 2,
+      "grid_area": 110
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0175",
+    "row_idx": 1588,
+    "language": "russian",
+    "image_file": "images/russian_0175.jpg",
+    "html_file": "ground_truth_html/russian_0175.html",
+    "width": 1538,
+    "height": 445,
+    "table_stats": {
+      "rows": 2,
+      "cols": 3,
+      "cells": 6,
+      "span_cells": 0,
+      "grid_area": 6
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0179",
+    "row_idx": 1589,
+    "language": "russian",
+    "image_file": "images/russian_0179.jpg",
+    "html_file": "ground_truth_html/russian_0179.html",
+    "width": 1477,
+    "height": 555,
+    "table_stats": {
+      "rows": 13,
+      "cols": 7,
+      "cells": 73,
+      "span_cells": 3,
+      "grid_area": 91
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0184",
+    "row_idx": 1590,
+    "language": "russian",
+    "image_file": "images/russian_0184.jpg",
+    "html_file": "ground_truth_html/russian_0184.html",
+    "width": 936,
+    "height": 830,
+    "table_stats": {
+      "rows": 20,
+      "cols": 6,
+      "cells": 80,
+      "span_cells": 8,
+      "grid_area": 120
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0185",
+    "row_idx": 1591,
+    "language": "russian",
+    "image_file": "images/russian_0185.jpg",
+    "html_file": "ground_truth_html/russian_0185.html",
+    "width": 1433,
+    "height": 1702,
+    "table_stats": {
+      "rows": 21,
+      "cols": 2,
+      "cells": 33,
+      "span_cells": 9,
+      "grid_area": 42
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0188",
+    "row_idx": 1592,
+    "language": "russian",
+    "image_file": "images/russian_0188.jpg",
+    "html_file": "ground_truth_html/russian_0188.html",
+    "width": 1396,
+    "height": 446,
+    "table_stats": {
+      "rows": 11,
+      "cols": 6,
+      "cells": 56,
+      "span_cells": 2,
+      "grid_area": 66
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0189",
+    "row_idx": 1593,
+    "language": "russian",
+    "image_file": "images/russian_0189.jpg",
+    "html_file": "ground_truth_html/russian_0189.html",
+    "width": 1427,
+    "height": 1070,
+    "table_stats": {
+      "rows": 13,
+      "cols": 6,
+      "cells": 74,
+      "span_cells": 1,
+      "grid_area": 78
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0191",
+    "row_idx": 1594,
+    "language": "russian",
+    "image_file": "images/russian_0191.jpg",
+    "html_file": "ground_truth_html/russian_0191.html",
+    "width": 1393,
+    "height": 657,
+    "table_stats": {
+      "rows": 16,
+      "cols": 7,
+      "cells": 112,
+      "span_cells": 0,
+      "grid_area": 112
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0193",
+    "row_idx": 1595,
+    "language": "russian",
+    "image_file": "images/russian_0193.jpg",
+    "html_file": "ground_truth_html/russian_0193.html",
+    "width": 1352,
+    "height": 957,
+    "table_stats": {
+      "rows": 13,
+      "cols": 8,
+      "cells": 94,
+      "span_cells": 4,
+      "grid_area": 104
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0194",
+    "row_idx": 1596,
+    "language": "russian",
+    "image_file": "images/russian_0194.jpg",
+    "html_file": "ground_truth_html/russian_0194.html",
+    "width": 925,
+    "height": 164,
+    "table_stats": {
+      "rows": 5,
+      "cols": 7,
+      "cells": 25,
+      "span_cells": 3,
+      "grid_area": 35
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0195",
+    "row_idx": 1597,
+    "language": "russian",
+    "image_file": "images/russian_0195.jpg",
+    "html_file": "ground_truth_html/russian_0195.html",
+    "width": 1063,
+    "height": 223,
+    "table_stats": {
+      "rows": 5,
+      "cols": 7,
+      "cells": 25,
+      "span_cells": 3,
+      "grid_area": 35
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0196",
+    "row_idx": 1598,
+    "language": "russian",
+    "image_file": "images/russian_0196.jpg",
+    "html_file": "ground_truth_html/russian_0196.html",
+    "width": 941,
+    "height": 1179,
+    "table_stats": {
+      "rows": 21,
+      "cols": 5,
+      "cells": 101,
+      "span_cells": 1,
+      "grid_area": 105
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0200",
+    "row_idx": 1599,
+    "language": "russian",
+    "image_file": "images/russian_0200.jpg",
+    "html_file": "ground_truth_html/russian_0200.html",
+    "width": 1176,
+    "height": 1965,
+    "table_stats": {
+      "rows": 35,
+      "cols": 2,
+      "cells": 63,
+      "span_cells": 7,
+      "grid_area": 70
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0201",
+    "row_idx": 1600,
+    "language": "russian",
+    "image_file": "images/russian_0201.jpg",
+    "html_file": "ground_truth_html/russian_0201.html",
+    "width": 1505,
+    "height": 1449,
+    "table_stats": {
+      "rows": 32,
+      "cols": 7,
+      "cells": 220,
+      "span_cells": 4,
+      "grid_area": 224
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0202",
+    "row_idx": 1601,
+    "language": "russian",
+    "image_file": "images/russian_0202.jpg",
+    "html_file": "ground_truth_html/russian_0202.html",
+    "width": 2024,
+    "height": 533,
+    "table_stats": {
+      "rows": 5,
+      "cols": 4,
+      "cells": 17,
+      "span_cells": 1,
+      "grid_area": 20
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0203",
+    "row_idx": 1602,
+    "language": "russian",
+    "image_file": "images/russian_0203.jpg",
+    "html_file": "ground_truth_html/russian_0203.html",
+    "width": 1249,
+    "height": 656,
+    "table_stats": {
+      "rows": 17,
+      "cols": 6,
+      "cells": 87,
+      "span_cells": 3,
+      "grid_area": 102
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0204",
+    "row_idx": 1603,
+    "language": "russian",
+    "image_file": "images/russian_0204.jpg",
+    "html_file": "ground_truth_html/russian_0204.html",
+    "width": 2063,
+    "height": 548,
+    "table_stats": {
+      "rows": 2,
+      "cols": 6,
+      "cells": 12,
+      "span_cells": 0,
+      "grid_area": 12
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0207",
+    "row_idx": 1604,
+    "language": "russian",
+    "image_file": "images/russian_0207.jpg",
+    "html_file": "ground_truth_html/russian_0207.html",
+    "width": 1442,
+    "height": 1309,
+    "table_stats": {
+      "rows": 19,
+      "cols": 8,
+      "cells": 152,
+      "span_cells": 0,
+      "grid_area": 152
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0210",
+    "row_idx": 1605,
+    "language": "russian",
+    "image_file": "images/russian_0210.jpg",
+    "html_file": "ground_truth_html/russian_0210.html",
+    "width": 547,
+    "height": 517,
+    "table_stats": {
+      "rows": 12,
+      "cols": 2,
+      "cells": 23,
+      "span_cells": 1,
+      "grid_area": 24
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0211",
+    "row_idx": 1606,
+    "language": "russian",
+    "image_file": "images/russian_0211.jpg",
+    "html_file": "ground_truth_html/russian_0211.html",
+    "width": 1311,
+    "height": 851,
+    "table_stats": {
+      "rows": 12,
+      "cols": 8,
+      "cells": 74,
+      "span_cells": 6,
+      "grid_area": 96
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0212",
+    "row_idx": 1607,
+    "language": "russian",
+    "image_file": "images/russian_0212.jpg",
+    "html_file": "ground_truth_html/russian_0212.html",
+    "width": 921,
+    "height": 165,
+    "table_stats": {
+      "rows": 5,
+      "cols": 7,
+      "cells": 25,
+      "span_cells": 3,
+      "grid_area": 35
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0213",
+    "row_idx": 1608,
+    "language": "russian",
+    "image_file": "images/russian_0213.jpg",
+    "html_file": "ground_truth_html/russian_0213.html",
+    "width": 1378,
+    "height": 1577,
+    "table_stats": {
+      "rows": 33,
+      "cols": 6,
+      "cells": 183,
+      "span_cells": 3,
+      "grid_area": 198
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0214",
+    "row_idx": 1609,
+    "language": "russian",
+    "image_file": "images/russian_0214.jpg",
+    "html_file": "ground_truth_html/russian_0214.html",
+    "width": 1219,
+    "height": 1880,
+    "table_stats": {
+      "rows": 44,
+      "cols": 2,
+      "cells": 88,
+      "span_cells": 0,
+      "grid_area": 88
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0216",
+    "row_idx": 1610,
+    "language": "russian",
+    "image_file": "images/russian_0216.jpg",
+    "html_file": "ground_truth_html/russian_0216.html",
+    "width": 1306,
+    "height": 1038,
+    "table_stats": {
+      "rows": 4,
+      "cols": 5,
+      "cells": 20,
+      "span_cells": 0,
+      "grid_area": 20
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0217",
+    "row_idx": 1611,
+    "language": "russian",
+    "image_file": "images/russian_0217.jpg",
+    "html_file": "ground_truth_html/russian_0217.html",
+    "width": 1361,
+    "height": 1723,
+    "table_stats": {
+      "rows": 8,
+      "cols": 3,
+      "cells": 24,
+      "span_cells": 0,
+      "grid_area": 24
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0218",
+    "row_idx": 1612,
+    "language": "russian",
+    "image_file": "images/russian_0218.jpg",
+    "html_file": "ground_truth_html/russian_0218.html",
+    "width": 1059,
+    "height": 520,
+    "table_stats": {
+      "rows": 15,
+      "cols": 3,
+      "cells": 39,
+      "span_cells": 3,
+      "grid_area": 45
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0219",
+    "row_idx": 1613,
+    "language": "russian",
+    "image_file": "images/russian_0219.jpg",
+    "html_file": "ground_truth_html/russian_0219.html",
+    "width": 1400,
+    "height": 1035,
+    "table_stats": {
+      "rows": 21,
+      "cols": 4,
+      "cells": 81,
+      "span_cells": 1,
+      "grid_area": 84
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0221",
+    "row_idx": 1614,
+    "language": "russian",
+    "image_file": "images/russian_0221.jpg",
+    "html_file": "ground_truth_html/russian_0221.html",
+    "width": 916,
+    "height": 938,
+    "table_stats": {
+      "rows": 26,
+      "cols": 4,
+      "cells": 88,
+      "span_cells": 6,
+      "grid_area": 104
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0222",
+    "row_idx": 1615,
+    "language": "russian",
+    "image_file": "images/russian_0222.jpg",
+    "html_file": "ground_truth_html/russian_0222.html",
+    "width": 1361,
+    "height": 1604,
+    "table_stats": {
+      "rows": 14,
+      "cols": 2,
+      "cells": 27,
+      "span_cells": 1,
+      "grid_area": 28
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0223",
+    "row_idx": 1616,
+    "language": "russian",
+    "image_file": "images/russian_0223.jpg",
+    "html_file": "ground_truth_html/russian_0223.html",
+    "width": 931,
+    "height": 977,
+    "table_stats": {
+      "rows": 22,
+      "cols": 6,
+      "cells": 112,
+      "span_cells": 4,
+      "grid_area": 132
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0224",
+    "row_idx": 1617,
+    "language": "russian",
+    "image_file": "images/russian_0224.jpg",
+    "html_file": "ground_truth_html/russian_0224.html",
+    "width": 1393,
+    "height": 473,
+    "table_stats": {
+      "rows": 12,
+      "cols": 6,
+      "cells": 68,
+      "span_cells": 2,
+      "grid_area": 72
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0226",
+    "row_idx": 1618,
+    "language": "russian",
+    "image_file": "images/russian_0226.jpg",
+    "html_file": "ground_truth_html/russian_0226.html",
+    "width": 1358,
+    "height": 571,
+    "table_stats": {
+      "rows": 11,
+      "cols": 6,
+      "cells": 56,
+      "span_cells": 2,
+      "grid_area": 66
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0227",
+    "row_idx": 1619,
+    "language": "russian",
+    "image_file": "images/russian_0227.jpg",
+    "html_file": "ground_truth_html/russian_0227.html",
+    "width": 508,
+    "height": 493,
+    "table_stats": {
+      "rows": 13,
+      "cols": 3,
+      "cells": 39,
+      "span_cells": 0,
+      "grid_area": 39
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0230",
+    "row_idx": 1620,
+    "language": "russian",
+    "image_file": "images/russian_0230.jpg",
+    "html_file": "ground_truth_html/russian_0230.html",
+    "width": 1042,
+    "height": 160,
+    "table_stats": {
+      "rows": 5,
+      "cols": 7,
+      "cells": 25,
+      "span_cells": 3,
+      "grid_area": 35
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0231",
+    "row_idx": 1621,
+    "language": "russian",
+    "image_file": "images/russian_0231.jpg",
+    "html_file": "ground_truth_html/russian_0231.html",
+    "width": 1360,
+    "height": 589,
+    "table_stats": {
+      "rows": 15,
+      "cols": 9,
+      "cells": 103,
+      "span_cells": 4,
+      "grid_area": 135
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0233",
+    "row_idx": 1622,
+    "language": "russian",
+    "image_file": "images/russian_0233.jpg",
+    "html_file": "ground_truth_html/russian_0233.html",
+    "width": 1065,
+    "height": 760,
+    "table_stats": {
+      "rows": 19,
+      "cols": 6,
+      "cells": 79,
+      "span_cells": 7,
+      "grid_area": 114
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0234",
+    "row_idx": 1623,
+    "language": "russian",
+    "image_file": "images/russian_0234.jpg",
+    "html_file": "ground_truth_html/russian_0234.html",
+    "width": 1040,
+    "height": 159,
+    "table_stats": {
+      "rows": 4,
+      "cols": 7,
+      "cells": 24,
+      "span_cells": 2,
+      "grid_area": 28
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0235",
+    "row_idx": 1624,
+    "language": "russian",
+    "image_file": "images/russian_0235.jpg",
+    "html_file": "ground_truth_html/russian_0235.html",
+    "width": 1412,
+    "height": 432,
+    "table_stats": {
+      "rows": 9,
+      "cols": 4,
+      "cells": 33,
+      "span_cells": 1,
+      "grid_area": 36
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0238",
+    "row_idx": 1625,
+    "language": "russian",
+    "image_file": "images/russian_0238.jpg",
+    "html_file": "ground_truth_html/russian_0238.html",
+    "width": 921,
+    "height": 165,
+    "table_stats": {
+      "rows": 5,
+      "cols": 7,
+      "cells": 25,
+      "span_cells": 3,
+      "grid_area": 35
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0240",
+    "row_idx": 1626,
+    "language": "russian",
+    "image_file": "images/russian_0240.jpg",
+    "html_file": "ground_truth_html/russian_0240.html",
+    "width": 1376,
+    "height": 400,
+    "table_stats": {
+      "rows": 1,
+      "cols": 4,
+      "cells": 4,
+      "span_cells": 0,
+      "grid_area": 4
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0241",
+    "row_idx": 1627,
+    "language": "russian",
+    "image_file": "images/russian_0241.jpg",
+    "html_file": "ground_truth_html/russian_0241.html",
+    "width": 514,
+    "height": 255,
+    "table_stats": {
+      "rows": 5,
+      "cols": 3,
+      "cells": 15,
+      "span_cells": 0,
+      "grid_area": 15
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0242",
+    "row_idx": 1628,
+    "language": "russian",
+    "image_file": "images/russian_0242.jpg",
+    "html_file": "ground_truth_html/russian_0242.html",
+    "width": 1312,
+    "height": 378,
+    "table_stats": {
+      "rows": 7,
+      "cols": 3,
+      "cells": 21,
+      "span_cells": 0,
+      "grid_area": 21
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0243",
+    "row_idx": 1629,
+    "language": "russian",
+    "image_file": "images/russian_0243.jpg",
+    "html_file": "ground_truth_html/russian_0243.html",
+    "width": 1472,
+    "height": 277,
+    "table_stats": {
+      "rows": 3,
+      "cols": 5,
+      "cells": 15,
+      "span_cells": 0,
+      "grid_area": 15
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0244",
+    "row_idx": 1630,
+    "language": "russian",
+    "image_file": "images/russian_0244.jpg",
+    "html_file": "ground_truth_html/russian_0244.html",
+    "width": 1285,
+    "height": 244,
+    "table_stats": {
+      "rows": 4,
+      "cols": 7,
+      "cells": 22,
+      "span_cells": 1,
+      "grid_area": 28
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0248",
+    "row_idx": 1631,
+    "language": "russian",
+    "image_file": "images/russian_0248.jpg",
+    "html_file": "ground_truth_html/russian_0248.html",
+    "width": 1359,
+    "height": 644,
+    "table_stats": {
+      "rows": 14,
+      "cols": 8,
+      "cells": 112,
+      "span_cells": 0,
+      "grid_area": 112
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0250",
+    "row_idx": 1632,
+    "language": "russian",
+    "image_file": "images/russian_0250.jpg",
+    "html_file": "ground_truth_html/russian_0250.html",
+    "width": 922,
+    "height": 943,
+    "table_stats": {
+      "rows": 21,
+      "cols": 6,
+      "cells": 96,
+      "span_cells": 6,
+      "grid_area": 126
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0251",
+    "row_idx": 1633,
+    "language": "russian",
+    "image_file": "images/russian_0251.jpg",
+    "html_file": "ground_truth_html/russian_0251.html",
+    "width": 1358,
+    "height": 197,
+    "table_stats": {
+      "rows": 3,
+      "cols": 8,
+      "cells": 24,
+      "span_cells": 0,
+      "grid_area": 24
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0252",
+    "row_idx": 1634,
+    "language": "russian",
+    "image_file": "images/russian_0252.jpg",
+    "html_file": "ground_truth_html/russian_0252.html",
+    "width": 736,
+    "height": 383,
+    "table_stats": {
+      "rows": 8,
+      "cols": 3,
+      "cells": 22,
+      "span_cells": 1,
+      "grid_area": 24
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0255",
+    "row_idx": 1635,
+    "language": "russian",
+    "image_file": "images/russian_0255.jpg",
+    "html_file": "ground_truth_html/russian_0255.html",
+    "width": 1469,
+    "height": 1107,
+    "table_stats": {
+      "rows": 25,
+      "cols": 3,
+      "cells": 60,
+      "span_cells": 8,
+      "grid_area": 75
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0256",
+    "row_idx": 1636,
+    "language": "russian",
+    "image_file": "images/russian_0256.jpg",
+    "html_file": "ground_truth_html/russian_0256.html",
+    "width": 1359,
+    "height": 689,
+    "table_stats": {
+      "rows": 9,
+      "cols": 4,
+      "cells": 36,
+      "span_cells": 0,
+      "grid_area": 36
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0258",
+    "row_idx": 1637,
+    "language": "russian",
+    "image_file": "images/russian_0258.jpg",
+    "html_file": "ground_truth_html/russian_0258.html",
+    "width": 1357,
+    "height": 168,
+    "table_stats": {
+      "rows": 4,
+      "cols": 4,
+      "cells": 10,
+      "span_cells": 2,
+      "grid_area": 16
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0259",
+    "row_idx": 1638,
+    "language": "russian",
+    "image_file": "images/russian_0259.jpg",
+    "html_file": "ground_truth_html/russian_0259.html",
+    "width": 1040,
+    "height": 159,
+    "table_stats": {
+      "rows": 5,
+      "cols": 7,
+      "cells": 25,
+      "span_cells": 3,
+      "grid_area": 35
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0260",
+    "row_idx": 1639,
+    "language": "russian",
+    "image_file": "images/russian_0260.jpg",
+    "html_file": "ground_truth_html/russian_0260.html",
+    "width": 1444,
+    "height": 1865,
+    "table_stats": {
+      "rows": 14,
+      "cols": 4,
+      "cells": 42,
+      "span_cells": 6,
+      "grid_area": 56
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0261",
+    "row_idx": 1640,
+    "language": "russian",
+    "image_file": "images/russian_0261.jpg",
+    "html_file": "ground_truth_html/russian_0261.html",
+    "width": 1214,
+    "height": 503,
+    "table_stats": {
+      "rows": 6,
+      "cols": 3,
+      "cells": 18,
+      "span_cells": 0,
+      "grid_area": 18
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0263",
+    "row_idx": 1641,
+    "language": "russian",
+    "image_file": "images/russian_0263.jpg",
+    "html_file": "ground_truth_html/russian_0263.html",
+    "width": 1362,
+    "height": 618,
+    "table_stats": {
+      "rows": 13,
+      "cols": 5,
+      "cells": 63,
+      "span_cells": 2,
+      "grid_area": 65
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0265",
+    "row_idx": 1642,
+    "language": "russian",
+    "image_file": "images/russian_0265.jpg",
+    "html_file": "ground_truth_html/russian_0265.html",
+    "width": 1371,
+    "height": 792,
+    "table_stats": {
+      "rows": 16,
+      "cols": 4,
+      "cells": 61,
+      "span_cells": 3,
+      "grid_area": 64
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0267",
+    "row_idx": 1643,
+    "language": "russian",
+    "image_file": "images/russian_0267.jpg",
+    "html_file": "ground_truth_html/russian_0267.html",
+    "width": 2167,
+    "height": 803,
+    "table_stats": {
+      "rows": 13,
+      "cols": 7,
+      "cells": 91,
+      "span_cells": 0,
+      "grid_area": 91
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0270",
+    "row_idx": 1644,
+    "language": "russian",
+    "image_file": "images/russian_0270.jpg",
+    "html_file": "ground_truth_html/russian_0270.html",
+    "width": 1362,
+    "height": 890,
+    "table_stats": {
+      "rows": 17,
+      "cols": 7,
+      "cells": 114,
+      "span_cells": 3,
+      "grid_area": 119
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0271",
+    "row_idx": 1645,
+    "language": "russian",
+    "image_file": "images/russian_0271.jpg",
+    "html_file": "ground_truth_html/russian_0271.html",
+    "width": 1268,
+    "height": 448,
+    "table_stats": {
+      "rows": 12,
+      "cols": 4,
+      "cells": 42,
+      "span_cells": 2,
+      "grid_area": 48
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0273",
+    "row_idx": 1646,
+    "language": "russian",
+    "image_file": "images/russian_0273.jpg",
+    "html_file": "ground_truth_html/russian_0273.html",
+    "width": 1266,
+    "height": 199,
+    "table_stats": {
+      "rows": 2,
+      "cols": 4,
+      "cells": 8,
+      "span_cells": 0,
+      "grid_area": 8
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0275",
+    "row_idx": 1647,
+    "language": "russian",
+    "image_file": "images/russian_0275.jpg",
+    "html_file": "ground_truth_html/russian_0275.html",
+    "width": 1177,
+    "height": 1887,
+    "table_stats": {
+      "rows": 34,
+      "cols": 2,
+      "cells": 60,
+      "span_cells": 8,
+      "grid_area": 68
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0276",
+    "row_idx": 1648,
+    "language": "russian",
+    "image_file": "images/russian_0276.jpg",
+    "html_file": "ground_truth_html/russian_0276.html",
+    "width": 650,
+    "height": 196,
+    "table_stats": {
+      "rows": 5,
+      "cols": 3,
+      "cells": 13,
+      "span_cells": 1,
+      "grid_area": 15
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0279",
+    "row_idx": 1649,
+    "language": "russian",
+    "image_file": "images/russian_0279.jpg",
+    "html_file": "ground_truth_html/russian_0279.html",
+    "width": 1380,
+    "height": 1591,
+    "table_stats": {
+      "rows": 29,
+      "cols": 3,
+      "cells": 86,
+      "span_cells": 1,
+      "grid_area": 87
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0282",
+    "row_idx": 1650,
+    "language": "russian",
+    "image_file": "images/russian_0282.jpg",
+    "html_file": "ground_truth_html/russian_0282.html",
+    "width": 1128,
+    "height": 1698,
+    "table_stats": {
+      "rows": 20,
+      "cols": 5,
+      "cells": 100,
+      "span_cells": 0,
+      "grid_area": 100
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  }
+]

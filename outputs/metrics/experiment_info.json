@@ -1,0 +1,18 @@
+{
+  "samples": 100,
+  "seed": 42,
+  "subsets": [
+    "clean",
+    "low_contrast",
+    "noisy"
+  ],
+  "metrics": [
+    "table_iou",
+    "cell_precision",
+    "cell_recall",
+    "cell_f1",
+    "row_accuracy",
+    "col_accuracy",
+    "processing_ms"
+  ]
+}

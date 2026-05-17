@@ -1,0 +1,5 @@
+﻿subset,documents,table_iou,cell_precision,cell_recall,cell_f1,row_accuracy,col_accuracy,processing_ms
+clean,34,1.0,1.0,1.0,1.0,1.0,1.0,178.84432058781385
+low_contrast,33,1.0,1.0,1.0,1.0,1.0,1.0,251.19541818276048
+noisy,33,1.0,1.0,1.0,1.0,1.0,1.0,278.7726242430367
+overall,100,1.0,1.0,1.0,1.0,1.0,1.0,235.69652300036978

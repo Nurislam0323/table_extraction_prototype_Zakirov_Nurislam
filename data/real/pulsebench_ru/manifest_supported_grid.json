@@ -1,0 +1,254 @@
+[
+  {
+    "sample_id": "russian_0010",
+    "row_idx": 1492,
+    "language": "russian",
+    "image_file": "images/russian_0010.jpg",
+    "html_file": "ground_truth_html/russian_0010.html",
+    "width": 1507,
+    "height": 380,
+    "table_stats": {
+      "rows": 7,
+      "cols": 2,
+      "cells": 14,
+      "span_cells": 0,
+      "grid_area": 14
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0058",
+    "row_idx": 1518,
+    "language": "russian",
+    "image_file": "images/russian_0058.jpg",
+    "html_file": "ground_truth_html/russian_0058.html",
+    "width": 1420,
+    "height": 1169,
+    "table_stats": {
+      "rows": 19,
+      "cols": 6,
+      "cells": 94,
+      "span_cells": 4,
+      "grid_area": 114
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0093",
+    "row_idx": 1540,
+    "language": "russian",
+    "image_file": "images/russian_0093.jpg",
+    "html_file": "ground_truth_html/russian_0093.html",
+    "width": 1277,
+    "height": 179,
+    "table_stats": {
+      "rows": 2,
+      "cols": 4,
+      "cells": 8,
+      "span_cells": 0,
+      "grid_area": 8
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0103",
+    "row_idx": 1546,
+    "language": "russian",
+    "image_file": "images/russian_0103.jpg",
+    "html_file": "ground_truth_html/russian_0103.html",
+    "width": 1365,
+    "height": 1344,
+    "table_stats": {
+      "rows": 33,
+      "cols": 2,
+      "cells": 66,
+      "span_cells": 0,
+      "grid_area": 66
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0121",
+    "row_idx": 1557,
+    "language": "russian",
+    "image_file": "images/russian_0121.jpg",
+    "html_file": "ground_truth_html/russian_0121.html",
+    "width": 1383,
+    "height": 908,
+    "table_stats": {
+      "rows": 16,
+      "cols": 7,
+      "cells": 112,
+      "span_cells": 0,
+      "grid_area": 112
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0152",
+    "row_idx": 1574,
+    "language": "russian",
+    "image_file": "images/russian_0152.jpg",
+    "html_file": "ground_truth_html/russian_0152.html",
+    "width": 1413,
+    "height": 1379,
+    "table_stats": {
+      "rows": 33,
+      "cols": 2,
+      "cells": 66,
+      "span_cells": 0,
+      "grid_area": 66
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0165",
+    "row_idx": 1584,
+    "language": "russian",
+    "image_file": "images/russian_0165.jpg",
+    "html_file": "ground_truth_html/russian_0165.html",
+    "width": 1260,
+    "height": 180,
+    "table_stats": {
+      "rows": 2,
+      "cols": 4,
+      "cells": 8,
+      "span_cells": 0,
+      "grid_area": 8
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0168",
+    "row_idx": 1585,
+    "language": "russian",
+    "image_file": "images/russian_0168.jpg",
+    "html_file": "ground_truth_html/russian_0168.html",
+    "width": 1502,
+    "height": 712,
+    "table_stats": {
+      "rows": 3,
+      "cols": 2,
+      "cells": 6,
+      "span_cells": 0,
+      "grid_area": 6
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0207",
+    "row_idx": 1604,
+    "language": "russian",
+    "image_file": "images/russian_0207.jpg",
+    "html_file": "ground_truth_html/russian_0207.html",
+    "width": 1442,
+    "height": 1309,
+    "table_stats": {
+      "rows": 19,
+      "cols": 8,
+      "cells": 152,
+      "span_cells": 0,
+      "grid_area": 152
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0226",
+    "row_idx": 1618,
+    "language": "russian",
+    "image_file": "images/russian_0226.jpg",
+    "html_file": "ground_truth_html/russian_0226.html",
+    "width": 1358,
+    "height": 571,
+    "table_stats": {
+      "rows": 11,
+      "cols": 6,
+      "cells": 56,
+      "span_cells": 2,
+      "grid_area": 66
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0240",
+    "row_idx": 1626,
+    "language": "russian",
+    "image_file": "images/russian_0240.jpg",
+    "html_file": "ground_truth_html/russian_0240.html",
+    "width": 1376,
+    "height": 400,
+    "table_stats": {
+      "rows": 1,
+      "cols": 4,
+      "cells": 4,
+      "span_cells": 0,
+      "grid_area": 4
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0256",
+    "row_idx": 1636,
+    "language": "russian",
+    "image_file": "images/russian_0256.jpg",
+    "html_file": "ground_truth_html/russian_0256.html",
+    "width": 1359,
+    "height": 689,
+    "table_stats": {
+      "rows": 9,
+      "cols": 4,
+      "cells": 36,
+      "span_cells": 0,
+      "grid_area": 36
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0261",
+    "row_idx": 1640,
+    "language": "russian",
+    "image_file": "images/russian_0261.jpg",
+    "html_file": "ground_truth_html/russian_0261.html",
+    "width": 1214,
+    "height": 503,
+    "table_stats": {
+      "rows": 6,
+      "cols": 3,
+      "cells": 18,
+      "span_cells": 0,
+      "grid_area": 18
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "sample_id": "russian_0273",
+    "row_idx": 1646,
+    "language": "russian",
+    "image_file": "images/russian_0273.jpg",
+    "html_file": "ground_truth_html/russian_0273.html",
+    "width": 1266,
+    "height": 199,
+    "table_stats": {
+      "rows": 2,
+      "cols": 4,
+      "cells": 8,
+      "span_cells": 0,
+      "grid_area": 8
+    },
+    "source": "https://huggingface.co/datasets/pulse-ai/PulseBench-Tab",
+    "license": "CC BY-NC-ND 4.0"
+  }
+]
