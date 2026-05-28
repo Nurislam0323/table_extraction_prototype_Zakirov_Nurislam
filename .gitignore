@@ -1,9 +1,21 @@
 __pycache__/
 *.py[cod]
 .venv/
+pydeps/
 .idea/
 .vscode/
 
 # Temporary local exports
 *.tmp
 *.log
+
+# User input/output folders
+input/*
+!input/README.md
+output/
+input_real_user/
+output_real_user/
+
+# Generated table exports can be recreated from metrics/predictions
+outputs/tables/
+outputs/real/**/tables/

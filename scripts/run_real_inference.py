@@ -4,15 +4,21 @@ import argparse
 import json
 import sys
 import time
+from dataclasses import asdict
 from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PYDEPS = ROOT / "pydeps"
+if PYDEPS.exists():
+    sys.path.insert(0, str(PYDEPS))
+sys.path.insert(0, str(ROOT / "src"))
 
 import pandas as pd
 from PIL import Image, ImageDraw, ImageFont
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "src"))
-
 from table_extraction.detector import detect_table_structure, prediction_to_dict
+from table_extraction.export import export_prediction_tables
+from table_extraction.ocr import add_ocr_to_prediction, get_ocr_status, ocr_summary
 
 
 def _font(size: int = 18, bold: bool = False):
@@ -75,7 +81,20 @@ def main() -> None:
     parser.add_argument("--manifest", type=Path, default=ROOT / "data" / "real" / "pulsebench_ru" / "manifest.json")
     parser.add_argument("--limit", type=int, default=0, help="0 means all rows from manifest")
     parser.add_argument("--output", type=Path, default=ROOT / "outputs" / "real" / "pulsebench_ru")
+    parser.add_argument("--ocr", choices=["auto", "on", "off"], default="auto")
+    parser.add_argument("--ocr-lang", default="rus+eng")
+    parser.add_argument("--tesseract-cmd", type=Path, default=None)
+    parser.add_argument("--ocr-psm", type=int, default=6)
+    parser.add_argument("--ocr-doc-limit", type=int, default=0, help="0 means OCR is applied to every document")
+    parser.add_argument("--export-xlsx", action="store_true")
+    parser.add_argument("--no-table-export", action="store_true")
     args = parser.parse_args()
+
+    ocr_status = get_ocr_status(args.ocr, language=args.ocr_lang, tesseract_cmd=args.tesseract_cmd)
+    if args.ocr == "on" and not ocr_status.available:
+        raise SystemExit(ocr_status.message)
+    if args.ocr == "auto" and not ocr_status.available:
+        print(f"OCR skipped: {ocr_status.message}")
 
     manifest_path = args.manifest
     dataset_dir = manifest_path.parent
@@ -84,7 +103,8 @@ def main() -> None:
     metrics_dir = output_dir / "metrics"
     predictions_dir = output_dir / "predictions"
     figures_dir = output_dir / "figures"
-    for path in [debug_dir, metrics_dir, predictions_dir, figures_dir]:
+    tables_dir = output_dir / "tables"
+    for path in [debug_dir, metrics_dir, predictions_dir, figures_dir, tables_dir]:
         path.mkdir(parents=True, exist_ok=True)
 
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
@@ -93,6 +113,7 @@ def main() -> None:
 
     predictions = []
     rows = []
+    ocr_documents = 0
     for item in manifest:
         image_path = dataset_dir / item["image_file"]
         debug_path = debug_dir / Path(item["image_file"]).name
@@ -101,6 +122,35 @@ def main() -> None:
         elapsed_ms = (time.perf_counter() - started) * 1000
         prediction_dict = prediction_to_dict(prediction)
         prediction_dict["sample_id"] = item["sample_id"]
+        run_ocr = (
+            ocr_status.available
+            and bool(prediction.cells)
+            and (args.ocr_doc_limit <= 0 or ocr_documents < args.ocr_doc_limit)
+        )
+        if run_ocr:
+            prediction_dict = add_ocr_to_prediction(
+                image_path,
+                prediction_dict,
+                status=ocr_status,
+                psm=args.ocr_psm,
+            )
+            ocr_documents += 1
+        else:
+            prediction_dict["ocr_status"] = asdict(ocr_status)
+            for cell in prediction_dict["cells"]:
+                cell["text"] = ""
+                cell["ocr_confidence"] = None
+                cell["ocr_engine"] = ocr_status.engine
+                if ocr_status.available:
+                    cell["ocr_error"] = "OCR skipped by --ocr-doc-limit."
+
+        if not args.no_table_export and prediction_dict["cells"]:
+            prediction_dict["exports"] = export_prediction_tables(
+                prediction_dict,
+                tables_dir,
+                item["sample_id"],
+                xlsx=args.export_xlsx,
+            )
         predictions.append(prediction_dict)
 
         stats = item.get("table_stats") or {}
@@ -128,7 +178,19 @@ def main() -> None:
             "row_abs_error": abs(gt_rows - prediction.rows),
             "col_abs_error": abs(gt_cols - prediction.cols),
             "processing_ms": elapsed_ms,
+            "ocr_ran": int(run_ocr),
         }
+        if run_ocr:
+            row.update(ocr_summary(prediction_dict))
+        else:
+            row.update(
+                {
+                    "ocr_cells": len(prediction_dict["cells"]),
+                    "ocr_cells_with_text": float("nan"),
+                    "ocr_text_fill_rate": float("nan"),
+                    "ocr_mean_confidence": float("nan"),
+                }
+            )
         rows.append(row)
 
     metrics = pd.DataFrame(rows)
@@ -137,6 +199,7 @@ def main() -> None:
         [
             {
                 "documents": len(metrics),
+                "ocr_documents": int(metrics["ocr_ran"].sum()) if len(metrics) else 0,
                 "table_found_rate": metrics["table_found"].mean() if len(metrics) else 0,
                 "row_accuracy": metrics["row_count_ok"].mean() if len(metrics) else 0,
                 "col_accuracy": metrics["col_count_ok"].mean() if len(metrics) else 0,
@@ -144,10 +207,30 @@ def main() -> None:
                 "avg_row_abs_error": metrics["row_abs_error"].mean() if len(metrics) else 0,
                 "avg_col_abs_error": metrics["col_abs_error"].mean() if len(metrics) else 0,
                 "processing_ms": metrics["processing_ms"].mean() if len(metrics) else 0,
+                "ocr_text_fill_rate": metrics["ocr_text_fill_rate"].mean() if len(metrics) else 0,
+                "ocr_mean_confidence": metrics["ocr_mean_confidence"].mean() if len(metrics) else 0,
             }
         ]
     )
     summary.to_csv(metrics_dir / "real_summary.csv", index=False, encoding="utf-8-sig")
+    (metrics_dir / "real_run_info.json").write_text(
+        json.dumps(
+            {
+                "manifest": str(manifest_path),
+                "limit": args.limit,
+                "ocr_doc_limit": args.ocr_doc_limit,
+                "ocr_documents": ocr_documents,
+                "ocr": asdict(ocr_status),
+                "exports": {
+                    "csv": not args.no_table_export,
+                    "xlsx": args.export_xlsx,
+                },
+            },
+            ensure_ascii=False,
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
     (predictions_dir / "real_predictions.json").write_text(
         json.dumps(predictions, ensure_ascii=False, indent=2),
         encoding="utf-8",
@@ -157,6 +240,7 @@ def main() -> None:
     draw_preview(preview_rows, output_dir, figures_dir / "real_pulsebench_ru_debug_preview.jpg")
 
     print("Real inference completed")
+    print(ocr_status.message)
     print(summary.to_string(index=False))
 
 

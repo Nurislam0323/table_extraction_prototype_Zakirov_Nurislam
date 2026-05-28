@@ -6,6 +6,8 @@
     "low_contrast",
     "noisy"
   ],
+  "ocr_doc_limit": 12,
+  "ocr_documents": 12,
   "metrics": [
     "table_iou",
     "cell_precision",
@@ -13,6 +15,22 @@
     "cell_f1",
     "row_accuracy",
     "col_accuracy",
-    "processing_ms"
-  ]
+    "processing_ms",
+    "ocr_text_fill_rate",
+    "ocr_text_accuracy",
+    "ocr_mean_confidence"
+  ],
+  "ocr": {
+    "requested": true,
+    "available": true,
+    "engine": "tesseract",
+    "language": "rus+eng",
+    "tesseract_cmd": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+    "tessdata_dir": "C:\\Users\\e_vla\\Desktop\\НИР\\Этапы НИР\\Прототип этапа 5\\table_extraction_prototype\\tessdata",
+    "message": "OCR доступен."
+  },
+  "exports": {
+    "csv": true,
+    "xlsx": true
+  }
 }

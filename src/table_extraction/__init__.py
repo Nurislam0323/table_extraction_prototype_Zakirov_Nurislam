@@ -1,4 +1,3 @@
-"""Baseline table-structure extraction prototype for NIR stage 5P."""
+"""Table data extraction prototype with structure detection, OCR, and export."""
 
-__all__ = ["synthetic", "detector", "metrics", "charts"]
-
+__all__ = ["synthetic", "detector", "metrics", "charts", "ocr", "export", "pipeline"]

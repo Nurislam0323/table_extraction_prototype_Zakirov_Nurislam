@@ -1,0 +1,19 @@
+{
+  "manifest": "data\\real\\pulsebench_ru\\manifest_supported_grid.json",
+  "limit": 0,
+  "ocr_doc_limit": 4,
+  "ocr_documents": 4,
+  "ocr": {
+    "requested": true,
+    "available": true,
+    "engine": "tesseract",
+    "language": "rus+eng",
+    "tesseract_cmd": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+    "tessdata_dir": "C:\\Users\\e_vla\\Desktop\\НИР\\Этапы НИР\\Прототип этапа 5\\table_extraction_prototype\\tessdata",
+    "message": "OCR доступен."
+  },
+  "exports": {
+    "csv": true,
+    "xlsx": true
+  }
+}

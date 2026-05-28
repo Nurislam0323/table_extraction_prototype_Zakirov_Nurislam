@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import re
+
 
 def iou(box_a: list[int], box_b: list[int]) -> float:
     ax1, ay1, ax2, ay2 = box_a
@@ -67,3 +69,32 @@ def evaluate_document(annotation: dict, prediction: dict) -> dict:
         "col_count_ok": int(annotation["cols"] == prediction["cols"]),
     }
 
+
+def normalize_text(value: str) -> str:
+    value = value.lower().replace("ё", "е")
+    value = re.sub(r"\s+", "", value)
+    value = re.sub(r"[^\w\d]+", "", value, flags=re.UNICODE)
+    return value
+
+
+def evaluate_ocr_text(annotation: dict, prediction: dict) -> dict:
+    expected = {
+        (int(cell["row"]), int(cell["col"])): normalize_text(str(cell.get("text", "")))
+        for cell in annotation.get("cells", [])
+    }
+    if not expected:
+        return {"ocr_text_accuracy": None, "ocr_text_matches": 0, "ocr_text_total": 0}
+
+    matches = 0
+    for cell in prediction.get("cells", []):
+        key = (int(cell.get("row", -1)), int(cell.get("col", -1)))
+        if key not in expected:
+            continue
+        predicted = normalize_text(str(cell.get("text", "")))
+        if predicted and predicted == expected[key]:
+            matches += 1
+    return {
+        "ocr_text_accuracy": matches / len(expected),
+        "ocr_text_matches": matches,
+        "ocr_text_total": len(expected),
+    }
